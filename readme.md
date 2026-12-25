@@ -27,8 +27,7 @@ At heart, I'm a curious generalist who loves learning, building, experimenting, 
 
 - **Product Marketing Management Trainee,** [BenQ India](https://www.benq.com/en-in/) — Product positioning, go-to-market strategy, market intelligence, creator marketing, and product launches.
 - **Data Engineering Analyst,** [Optum](https://www.optum.com/) — Data engineering, CI/CD transformation, workflow automation, data governance, and platform optimisation.
-- **UI/UX Designer,** Nomadopedia — User experience and interface design.
-- **UI/UX Designer,** Evlomo — User experience and interface design.
+- **UI/UX Designer,** [Evlomo](https://www.evlomo.com/) — User experience and interface design.
 
 ---
 
@@ -58,7 +57,7 @@ At heart, I'm a curious generalist who loves learning, building, experimenting, 
 When I'm not working, you'll probably find me:
 
 - Creating content and documenting experiences on [Instagram](https://www.instagram.com/bhrigu.raj_/).
-- Playing guitar, writing songs, or experimenting with music production.
+- Playing guitar, writing songs, or experimenting with music production. [Spotify](https://open.spotify.com/artist/1teC9EKrtVNzXlnhbP7sXH?si=YueHBRATRHmOP3RYTfPmIg)
 - Playing cricket, lifting weights, or trying something new.
 - Exploring new places, meeting interesting people, and collecting stories.
 
@@ -77,44 +76,22 @@ When I'm not working, you'll probably find me:
  
 ---
  
-## Working History
- 
-- **Head, Product & UX,** [Damco Group](https://www.damcogroup.com/) 
-- **Next Gen India Fellow, New Technologies,** [United Nations Foundation](https://unfoundation.org/) & [CEEW](https://www.ceew.in/) 
-- **AI Ethics & Literacy Fellow,** [Aula Fellowship](https://www.aulafellowship.com/) 
-- **Product Manager** [Zomato](https://www.zomato.com/) 
-- **Product Manager,** [Zomato — Xtreme](https://www.zomato.com/) 
-- **Product Manager,** [Housing.com](https://housing.com) 
-- **Product Strategy Manager,** [Mobile Premier League](https://www.mpl.live/) 
-- **UX Researcher,** [Hike](https://hike.in/) 
-- **HCI Researcher,** [Concordia University, Montreal](https://www.concordia.ca/) 
-- **HCI Researcher,** [IIT Delhi](https://home.iitd.ac.in/) 
-- **Behavioural Economics Researcher,** [SPJIMR Mumbai](https://www.spjimr.org/) 
-- **UX & Strategy Researcher,** [ISB Hyderabad](https://www.isb.edu/)
-- **HCI Researcher,** [UPES Dehradun](https://www.upes.ac.in/) 
-- **Product Manager,** [Atom EI](https://www.atomei.co/) 
-- **Responsible Tech UNet Director,** [All Tech Is Human](https://alltechishuman.org/) 
-- **UX Designer,** Dental For Home 
-- **UX Designer,** Ridvig Technologies 
-- **Visual Communication Designer,** [Songdew](https://www.songdew.com/) 
- 
----
  
 ## Speaking
  
-- 🎤 **GCC Summit 2025** — Leadership Panel & Roundtable, Government of UP & InvestUP
-- 🌍 **AIESEC International Congress 2025, Sri Lanka** — Panel Speaker, UN Foundation (400+ leaders, 105+ countries)
+- 🎤 **Devfest 2026, Pune** — Leadership Panel & Roundtable, Government of UP & InvestUP
+- 🌍 **Leadership Summit 2025, IIM Raipur** — Panel Speaker, UN Foundation (400+ leaders, 105+ countries)
  
 ---
  
 ## Social
  
 1. [LinkedIn](https://www.linkedin.com/in/bhrigurajboro/)
-2. [Portfolio](https://www.dhairyanagpal.com)
-3. [X / Twitter](https://x.com/dhairyaanagpal)
-4. [Google Scholar](https://scholar.google.com/citations?user=cK74Pn4AAAAJ&hl=en)
-5. [Medium](https://medium.com/@dhairyanagpal)
-6. [Substack](https://substack.com/@dhairyaanagpal)
+2. [Portfolio]()
+3. [X / Twitter]()
+4. [Google Scholar]()
+5. [Medium]()
+6. [Substack]()
 7. [Email](mailto:bhriguraj.official@gmail.com)
 ---
  
