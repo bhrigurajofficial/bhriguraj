@@ -79,8 +79,8 @@ When I'm not working, you'll probably find me:
  
 ## Speaking
  
-- 🎤 **Devfest 2026, Pune** — Leadership Panel & Roundtable, Government of UP & InvestUP
-- 🌍 **Leadership Summit 2025, IIM Raipur** — Panel Speaker, UN Foundation (400+ leaders, 105+ countries)
+- 🎤 **Devfest 2026, Pune** — Tech Panel & Roundtable, Google Developer's Group Pune
+- 🌍 **Leadership Summit 2025, IIM Raipur** — Host, IIM Raipur (30+ CXOs in attendance)
  
 ---
  
@@ -95,4 +95,4 @@ When I'm not working, you'll probably find me:
 7. [Email](mailto:bhriguraj.official@gmail.com)
 ---
  
-`Figma` `Linear` `Notion` `Float` `Jira` `Miro` `Sketch` `Adobe XD` `Python` `SQL` `HTML/CSS` `JavaScript` `Flask` `Git` `Tableau` `Power BI` `MoEngage` `MixPanel` `Hotjar` `Microsoft Clarity` `Maze` `Google Analytics` `Salesforce` `Excel`
+`Figma` `Linear` `Notion` `Float` `Jira` `Adobe XD` `Python` `SQL` `HTML/CSS` `JavaScript` `Flask` `Git` `Tableau` `Power BI` `Google Analytics` `Salesforce` `Excel`
