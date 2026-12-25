@@ -1,10 +1,6 @@
 # Hi, I'm Bhrigu raj👋
  
 ## About
- 
-# Hi, I'm Bhriguraj Boro 👋
-
-## About
 
 I enjoy building things at the intersection of technology, product, data, and creativity. Sometimes that means turning a business problem into a product strategy, sometimes automating a complex workflow, and sometimes creating something from scratch just to see where an idea can go.
 
