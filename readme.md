@@ -2,14 +2,78 @@
  
 ## About
  
-I build products, design studios, and policy frameworks, usually at the same time. I completed my undergrad from [Delhi Technological University](https://dtu.ac.in) with a Gold Medal (Rank 1) in Human-Computer Interaction and a Foundation in Data Science & Programming from [IIT Madras](https://www.iitm.ac.in/). I work across product management, strategy, policy, UX and AI frameworks and I have explored all of them extensively to the conclude that I equally love all of them.
- 
-I currently lead Product & UX at [Damco Group](https://www.damcogroup.com/), where I built a design and product studio from scratch (15+ designers, 30+ engagements, cross domain & industry, enterprise AI). Before this, I was at [Zomato](https://www.zomato.com/) owning the logistics cost product charter, rider incentives, payouts, cost-per-order, gigs. I've also shipped at [Housing.com](https://housing.com), [MPL](https://www.mpl.live/), [Hike](https://hike.in/), and done research at [IIT Delhi](https://home.iitd.ac.in/), [Concordia University](https://www.concordia.ca/), [ISB](https://www.isb.edu/), [SPJIMR](https://www.spjimr.org/), and [UPES](https://www.upes.ac.in/). I'm also a [United Nations Foundation Fellow](https://unfoundation.org/) working on responsible tech and AI governance, and a published researcher (ICoRD 2025, Pan IIM, UX Planet).
- 
-Besides tech and product, I'm an artist and sculptor. I conduct workshops in various art mediums (foam clay, resin, fluid art), and have partnered with folks like [Palo Alto Networks](https://www.paloaltonetworks.com/) for sessions. I sell original work globally through [DNS](https://art.dhairyanagpal.com). I love playing musical instruments, dancing, and reading. At any given point in time, you'll probably find me cooking something. I have a deep interest in AI ethics, the epistemic, the ethical, the experiential, all of it.
+# Hi, I'm Bhriguraj Boro 👋
+
+## About
+
+I enjoy building things at the intersection of technology, product, data, and creativity. Sometimes that means turning a business problem into a product strategy, sometimes automating a complex workflow, and sometimes creating something from scratch just to see where an idea can go.
+
+I'm an Electronics and Communication Engineering graduate from [NIT Silchar](https://www.nits.ac.in/) and an MBA graduate from [IIM Raipur](https://iimraipur.ac.in/). My journey has taken me across data engineering, product management, product marketing, business strategy, and user experience. I've always been curious about how technology works, but even more interested in how it can solve meaningful problems for people and businesses.
+
+I currently work in Product Marketing at [BenQ India](https://www.benq.com/en-in/), where I work across product positioning, go-to-market strategy, market research, creator collaborations, and digital campaigns. I've been involved in product launches, channel and market visits, technology events, and initiatives to build awareness and adoption for BenQ's productivity monitor portfolio.
+
+Before my MBA, I worked with [Optum](https://www.optum.com/) as a Data Engineering Analyst, contributing to data platform transformation, CI/CD re-engineering, governance frameworks, and workflow automation. My work included improving infrastructure efficiency, reducing pipeline costs, and migrating Airflow workflows using Python.
+
+Outside work, I'm a creator, musician, guitarist, and an occasional painter. I enjoy making videos, experimenting with ideas, playing cricket, lifting weights, and exploring the intersection of technology and human behaviour. I'm particularly interested in AI, product-led growth, developer productivity, and the ways data can make better decisions possible.
+
+At heart, I'm a curious generalist who loves learning, building, experimenting, and connecting seemingly unrelated dots.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhrigurajboro/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/bhrigu.raj_/)
+
+---
+
+## Working History
+
+- **Product Marketing Management Trainee,** [BenQ India](https://www.benq.com/en-in/) — Product positioning, go-to-market strategy, market intelligence, creator marketing, and product launches.
+- **Data Engineering Analyst,** [Optum](https://www.optum.com/) — Data engineering, CI/CD transformation, workflow automation, data governance, and platform optimisation.
+- **UI/UX Designer,** Nomadopedia — User experience and interface design.
+- **UI/UX Designer,** Evlomo — User experience and interface design.
+
+---
+
+## Selected Achievements
+
+- 🏆 **BRS 3.0 / Yukti 3.0 Winner** — Won a business case competition focused on the NVIDIA GPU supply shock.
+- 🚀 **Reliance Idea Buzz** — Ranked among the Top 34 teams out of 2,200+ participants.
+- 💡 **GSK E-Cube** — Reached the national Top 30 out of 4,500+ participants.
+- 🏅 **Axis Moves & Xiaomi Summit** — Finalist.
+- 🎯 **UltraTech UltaQuest** — Top 20 nationally in the UBS track.
+- 🏏 **IIM Raipur Cricket Team** — Represented the institute as part of its 23-member squad.
+
+---
+
+## What I Like Working On
+
+- **Product Management:** Product strategy, positioning, user research, product discovery, and go-to-market execution.
+- **Data & Engineering:** Data pipelines, Python automation, SQL, Airflow, CI/CD, and data-driven decision-making.
+- **Marketing & Growth:** Digital campaigns, performance marketing, creator partnerships, market intelligence, and growth experiments.
+- **AI & Technology:** AI-powered workflows, vibe coding, developer productivity, and practical applications of emerging technology.
+- **Design & Creativity:** UI/UX, storytelling, content creation, music, and visual experimentation.
+
+---
+
+## Beyond Work 🎸
+
+When I'm not working, you'll probably find me:
+
+- Creating content and documenting experiences on [Instagram](https://www.instagram.com/bhrigu.raj_/).
+- Playing guitar, writing songs, or experimenting with music production.
+- Playing cricket, lifting weights, or trying something new.
+- Exploring new places, meeting interesting people, and collecting stories.
+
+---
+
+## Tech Stack & Tools
+
+`Python` `SQL` `Apache Airflow` `Git` `CI/CD` `Data Engineering` `Data Analytics` `Product Management` `Product Marketing` `Go-to-Market Strategy` `Market Research` `Figma` `UI/UX` `Digital Marketing` `Google Analytics` `Excel` `Power BI` `n8n` `AI Tools` `Automation`
+
+---
+
+*Always curious. Always building. Always learning.* 🚀
   
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhairyanagpal/)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dhairyanagpal18@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)(https://www.linkedin.com/in/bhrigurajboro/)]
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhriguraj.official@gmail.com)
  
 ---
  
@@ -36,20 +100,6 @@ Besides tech and product, I'm an artist and sculptor. I conduct workshops in var
  
 ---
  
-## Publications
- 
-1. *"I don't get affected by it at all"* — Cookie consent, user autonomy & UX — **ICoRD 2025**
-2. *"Self-Gifting Products with Credit Card Reward Points"* — **9th Pan IIM Conference, 2023**
-3. *"India in Future Tense: 47 Words for 2047"* — **CEEW & UN Foundation, 2024**
-4. *"Our Future India: A Youth-Led Blueprint for Viksit Bharat 2047"* — **CEEW & UN Foundation, 2025** 
-5. *"Ethnographic Analysis of Tourist Post Covid-19"* — **UX Planet, 2022**
-6. *"The Ethical Dimensions of Human-Computer Interaction"* — **UX Planet, 2023**
-7. *"Breaking Down Barriers: Usability Challenges in MFA Systems"* — **Bootcamp, 2023**
-8. *"Are Your Devices Constantly Listening to Your Every Word?"* — **UX Planet, 2023**
-9. *"Universal Design: Need for Assistive & Accessible Technology"* — **Bootcamp, 2021**
- 
----
- 
 ## Speaking
  
 - 🎤 **GCC Summit 2025** — Leadership Panel & Roundtable, Government of UP & InvestUP
@@ -59,14 +109,13 @@ Besides tech and product, I'm an artist and sculptor. I conduct workshops in var
  
 ## Social
  
-1. [LinkedIn](https://www.linkedin.com/in/dhairyanagpal/)
+1. [LinkedIn](https://www.linkedin.com/in/bhrigurajboro/)
 2. [Portfolio](https://www.dhairyanagpal.com)
 3. [X / Twitter](https://x.com/dhairyaanagpal)
 4. [Google Scholar](https://scholar.google.com/citations?user=cK74Pn4AAAAJ&hl=en)
 5. [Medium](https://medium.com/@dhairyanagpal)
 6. [Substack](https://substack.com/@dhairyaanagpal)
-7. [Email](mailto:dhairyanagpal18@gmail.com)
- 
+7. [Email](mailto:bhriguraj.official@gmail.com)
 ---
  
 `Figma` `Linear` `Notion` `Float` `Jira` `Miro` `Sketch` `Adobe XD` `Python` `SQL` `HTML/CSS` `JavaScript` `Flask` `Git` `Tableau` `Power BI` `MoEngage` `MixPanel` `Hotjar` `Microsoft Clarity` `Maze` `Google Analytics` `Salesforce` `Excel`
