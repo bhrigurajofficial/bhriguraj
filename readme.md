@@ -18,8 +18,8 @@ Outside work, I'm a creator, musician, guitarist, and an occasional painter. I e
 
 At heart, I'm a curious generalist who loves learning, building, experimenting, and connecting seemingly unrelated dots.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhrigurajboro/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/bhrigu.raj_/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=red)](https://www.linkedin.com/in/bhrigurajboro/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=red)](https://www.instagram.com/bhrigu.raj_/)
 
 ---
 
